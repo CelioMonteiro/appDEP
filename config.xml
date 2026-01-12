@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="br.com.nucleorh.dep" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>D.E.P. - Cidadão Ativo</name>
+    <description>
+        Sistema de Denúncias de Eventos Públicos (Iluminação, Buracos, Vazamentos).
+    </description>
+    <author email="contato@nucleorh.com.br" href="https://www.nucleorh.com.br">
+        Equipe D.E.P.
+    </author>
+
+    <content src="home.html" />
+
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-navigation href="https://www.nucleorh.com.br/*" />
+    <allow-intent href="tel:*" />
+    <allow-intent href="sms:*" />
+    <allow-intent href="geo:*" />
+
+    <preference name="Orientation" value="portrait" />
+    <preference name="Fullscreen" value="false" />
+    
+    <preference name="AndroidWindowSplashScreenBackground" value="#6f42c1" />
+    
+    <preference name="AndroidWindowSplashScreenAnimatedIcon" value="res/icon/android/splash_icon.png" />
+    
+    <preference name="AutoHideSplashScreen" value="true" />
+    <preference name="SplashScreenDelay" value="3000" />
+    <preference name="FadeSplashScreen" value="true" />
+    <preference name="FadeSplashScreenDuration" value="300" />
+
+    <platform name="android">
+        <icon src="res/icon/android/icon.png" />
+        
+        <allow-intent href="market:*" />
+        <preference name="StatusBarStyle" value="lightcontent" />
+    </platform>
+
+    <platform name="ios">
+        <allow-intent href="itms:*" />
+        <allow-intent href="itms-apps:*" />
+        <preference name="StatusBarOverlaysWebView" value="true" />
+    </platform>
+
+    <plugin name="cordova-plugin-geolocation" spec="^5.0.0" />
+    <plugin name="cordova-plugin-statusbar" spec="^3.0.0" />
+</widget>
